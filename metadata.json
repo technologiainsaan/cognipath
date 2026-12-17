@@ -1,0 +1,7 @@
+{
+  "name": "CogniPath - AI Learning Coach",
+  "description": "Personalized AI-powered learning roadmap generator, adaptive daily to-do planner, smart revision system, weekly quizzes, progress analytics, interactive AI coach chat, and downloadable verified certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
