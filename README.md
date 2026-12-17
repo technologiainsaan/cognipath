@@ -1,5 +1,7 @@
 # CogniPath — AI Learning Coach
 
+🌐 **Live Website:** [https://cognipath-sand.vercel.app](https://cognipath-sand.vercel.app)
+
 Personalized AI-powered learning roadmap generator, adaptive daily to-do planner, smart revision system, weekly quizzes, progress analytics, interactive AI coach chat, and downloadable verified certificates.
 
 ## Run Locally
@@ -24,5 +26,5 @@ Personalized AI-powered learning roadmap generator, adaptive daily to-do planner
    # or
    npm run dev
    ```
-4. Open in your browser:
+4. Open locally in your browser:
    **http://localhost:3000**
