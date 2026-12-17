@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# CogniPath — AI Learning Coach
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/d0c4c509-0d02-46ca-9406-7832d7c7db33
+Personalized AI-powered learning roadmap generator, adaptive daily to-do planner, smart revision system, weekly quizzes, progress analytics, interactive AI coach chat, and downloadable verified certificates.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js or Bun
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+   ```bash
+   bun install
+   # or
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and set your `GEMINI_API_KEY`:
+   ```env
+   GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+   GEMINI_MODEL="gemini-3.5-flash-lite"
+   PORT=3000
+   ```
 3. Run the app:
-   `npm run dev`
+   ```bash
+   bun run dev
+   # or
+   npm run dev
+   ```
+4. Open in your browser:
+   **http://localhost:3000**
